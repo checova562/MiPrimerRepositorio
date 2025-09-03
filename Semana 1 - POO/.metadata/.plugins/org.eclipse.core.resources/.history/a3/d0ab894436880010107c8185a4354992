@@ -1,0 +1,53 @@
+package com.mx.Audifonos;
+
+import java.util.ArrayList;
+import java.util.List;
+
+
+public class Implementacion implements IMetodos {
+
+	
+	List<Audifonos> lista = new ArrayList<Audifonos>();
+	
+	@Override
+	public void editar(int indice, Audifonos audifonos) {
+		lista.set(indice, audifonos);
+		
+	}
+
+	@Override
+	public void mostrar() {
+		System.out.println(lista);
+		
+	}
+
+	@Override
+	public void eliminar(int indice) {
+		lista.remove(indice);
+		
+	}
+
+	@Override
+	public Audifonos buscar(int indice) {
+		// TODO Auto-generated method stub
+		return lista.get(indice);
+	}
+
+	@Override
+	public void contar() {
+		int contardor=lista.size();
+		System.out.println("la lista contien"+lista+"audifonos registrados");
+		
+	}
+
+	@Override
+	public void guardar(Audifonos audifonos) {
+		lista.add(audifonos);
+		
+	}
+
+
+		
+	
+
+}

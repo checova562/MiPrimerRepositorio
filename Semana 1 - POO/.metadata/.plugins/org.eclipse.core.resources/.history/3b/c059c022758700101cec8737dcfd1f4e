@@ -1,0 +1,50 @@
+package com.mx.Perro;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class Principal {
+	
+	public static void main (String[]args) {
+		
+		
+		Perro mascota1= new Perro("Sharpei", "kenji", 5, "articulaciones");
+		Perro mascota2= new Perro("koker", "chencha", 10, "no ve ");
+		Perro mascota3= new Perro("pastor aleman", "flako", 5, "cadera");
+		Perro mascota4= new Perro("boxer", "cacheton", 3, "se le cae el pelo");
+		Perro mascota5= new Perro("buldog", "pulga", 6, "se casa rapido");
+		
+		List<Perro>lista = new ArrayList<Perro>();
+		
+		lista.add(mascota1);
+		lista.add(mascota2);
+		lista.add(mascota3);
+		lista.add(mascota4);
+		lista.add(mascota5);
+		
+		System.out.println(lista);
+		
+		Perro perro = null;
+		perro= lista.get(0);
+		System.out.println(perro); 
+		
+		perro = lista.get(3);
+		perro.setRasa("popi");
+		perro.setEdad(3);
+		System.out.println(perro);
+
+		lista.remove(4);
+		System.out.println("lista de perros actualizada\n"+lista);
+		
+		System.out.println("existe"+lista.size()+"perros registrados ");
+		
+		lista.clear();
+		
+		if(lista.isEmpty()) {
+			System.out.println("la lista esta vacia");
+		}else {
+			System.out.println("esta lista \n"+lista);
+		}
+	}
+
+}

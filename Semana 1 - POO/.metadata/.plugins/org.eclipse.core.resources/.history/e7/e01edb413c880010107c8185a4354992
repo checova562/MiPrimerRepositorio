@@ -1,0 +1,85 @@
+package com.mx.Audifonos;
+
+import java.util.ArrayList;
+import java.util.List;
+
+
+public class Implementacion implements IMetodos {
+
+	
+	List<Audifonos> lista = new ArrayList<Audifonos>();
+	Audifonos a =null;
+	
+	@Override
+	public void editar(int indice, Audifonos audifonos) {
+		lista.set(indice, audifonos);
+		
+	}
+
+	@Override
+	public void mostrar() {
+		System.out.println(lista);
+		
+	}
+
+	@Override
+	public void eliminar(int indice) {
+	    if (indice >= 0 && indice < lista.size()) {
+	        lista.remove(indice);
+	        System.out.println("El audífono fue eliminado.");
+	    } else {
+	        System.out.println("Error: el índice no existe.");
+	    }
+	}
+
+
+	@Override
+	public Audifonos buscar(int indice) {
+	    if (indice >= 0 && indice < lista.size()) {
+	        return lista.get(indice);
+	    } else {
+	        System.out.println("Error: índice fuera de rango.");
+	        return null;
+	    }
+	}
+
+	@Override
+	public void contar() {
+		int contardor=lista.size();
+		System.out.println("la lista contien"+lista+"audifonos registrados");
+		
+	}
+
+	@Override
+	public void guardar(Audifonos audifonos) {
+		   // Validar que no sea null
+	    if (a == null) {
+	        System.out.println("Error: el audífono no puede ser nulo.");
+	        return;
+	    }
+
+	    // Validar que no existan duplicados
+	    for (Audifonos existente : lista) {
+	        if (existente.getMarca().equalsIgnoreCase(a.getMarca()) &&
+	            existente.getModelo().equalsIgnoreCase(a.getModelo())) {
+	            System.out.println("Error: ya existe un audífono con la misma marca y modelo.");
+	            return;
+	        }
+	    }
+
+	    lista.add(a);
+	    System.out.println("Audífono agregado correctamente.");
+	}
+
+	public boolean existe(Audifonos a) {
+	    for (Audifonos item : lista) {
+	        if (item.getModelo().equalsIgnoreCase(a.getModelo()) &&
+	            item.getMarca().equalsIgnoreCase(a.getMarca())) {
+	            return true; // duplicado
+	        }
+	    }
+	    return false;
+	}
+
+
+}

@@ -1,0 +1,51 @@
+package com.mx.Implementacion;
+
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+
+import com.mx.Entidad.Audifonos;
+import com.mx.Principal.IMetodos;
+
+
+
+public class ImplementacionAudi implements IMetodos{
+
+	
+	
+List<Audifonos> lista = new ArrayList<Audifonos>();
+
+@Override
+public void guardar(Object key, Object value) {
+	// TODO Auto-generated method stub
+	
+}
+
+@Override
+public void editar(Object key, Object value) {
+	// TODO Auto-generated method stub
+	
+}
+
+@Override
+public void eliminar(Object key) {
+	// TODO Auto-generated method stub
+	
+}
+
+@Override
+public Object buscar(Object key) {
+	// TODO Auto-generated method stub
+	return null;
+}
+
+@Override
+public void mostrar() {
+	// TODO Auto-generated method stub
+	
+}
+
+}
+	
+	
+	

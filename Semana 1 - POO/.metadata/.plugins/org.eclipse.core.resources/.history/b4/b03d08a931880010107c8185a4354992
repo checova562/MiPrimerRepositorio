@@ -1,0 +1,35 @@
+package com.mx.Audifonos;
+
+public class Principal {
+
+	public static void main(String[] args) {
+		
+		Audifonos a1 = new Audifonos("WH-1000XM4", "Sony", "Over-ear", 6500);
+		Audifonos a2 = new Audifonos("AirPods Pro 2", "Apple", "In-ear", 5500);
+		Audifonos a3 = new Audifonos("QuietComfort 45", "Bose", "Over-ear", 7200);
+		Audifonos a4 = new Audifonos("Redmi Buds 4", "Xiaomi", "In-ear", 1200);
+		
+		Audifonos a =null;
+		Implementacion imp =new Implementacion();
+		
+		imp.guardar(a1);
+		imp.guardar(a2);
+		imp.guardar(a3);
+		imp.guardar(a4);
+		
+		imp.mostrar();
+		a = imp.buscar(0);
+		System.out.println(a);
+		
+		a=imp.buscar(1);
+		a.setMarca("apple");
+		imp.editar(1, a);
+		
+		imp.eliminar(0);
+		imp.mostrar();
+		
+		imp.contar();
+
+	}
+
+}

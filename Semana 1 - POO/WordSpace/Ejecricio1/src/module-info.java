@@ -1,0 +1,2 @@
+module Ejecricio1 {
+}

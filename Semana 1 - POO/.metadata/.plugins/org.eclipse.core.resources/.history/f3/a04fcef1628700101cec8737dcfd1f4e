@@ -1,0 +1,15 @@
+package com.mx.Perro;
+
+public class Principal {
+	
+	public static void main (String[]args) {
+		
+		
+		Perro mascota1= new Perro("Sharpei", "kenji", 5, "articulaciones");
+		Perro mascota2= new Perro("koker", "chencha", 10, "no ve ");
+		Perro mascota3= new Perro("pastor aleman", "flako", 5, "cadera");
+		Perro mascota4= new Perro("boxer", "cacheton", 3, "se le cae el pelo");
+		Perro mascota5= new Perro("buldog", "pulga", 6, "se casa rapido");
+	}
+
+}

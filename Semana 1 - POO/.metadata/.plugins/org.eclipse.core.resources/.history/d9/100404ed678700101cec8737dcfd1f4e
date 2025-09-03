@@ -1,0 +1,64 @@
+package com.mx.persona;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class Prinsipal {
+
+	// metodo que hace que se compile mi programa 
+	public static void main (String[]args) {
+		//intanciar los objetos(crear el objeto de los metodos ceclarados en mi clase persona 
+		// se manda a llemar a la clase para darle el vcalor de esa clase a una variable objeto 
+		//utilizadola palabra reservada new que manda a traer a mis constructores
+		Persona gente1 = new Persona("Raul", "Jimenez", 23 , "mexicano");
+	    Persona gente2 = new Persona("Jorge", "Hernandez", 25, "Mexicana");
+	    Persona gente3 = new Persona("Carlos", "Jaramillo", 24, "Mexicana");
+	    Persona gente4 = new Persona("Eduardo", "Blanco", 23, "Mexicana");
+	    Persona gente5 = new Persona("Sergio", "Carrubias", 33, "Mexicano");
+	    Persona persona1 = new Persona("Takio", "Sanchez", 31, "Mexicana");
+
+		
+		List<Persona> lista = new ArrayList<Persona>();
+		
+		//agregar a los objetos a la lista 
+		   lista.add(gente1);
+	        lista.add(gente2);
+	        lista.add(gente3);
+	        lista.add(gente4);
+	        lista.add(gente5);
+	        lista.add(persona1);
+	        //mostar lo que tiene la lista  
+	        System.out.println(lista);
+	        
+	        //crear un axiliar 
+	        Persona perso = null;
+	        perso = lista.get(0);
+	        System.out.println(perso);
+	        
+	        //editar un objeto
+	        perso = lista.get(2);
+	        perso.setNombre("mariana");
+	        perso.setEdad(33);
+	        System.out.println(perso);
+	        
+	        //eliminar un objeto de la lista 
+	        lista.remove(5);
+	        System.out.println("lista a ctualizada\n"+lista);
+	        //contar los elementos en la lista 
+	        System.out.println("Existen " +lista.size()+ "personas rtegistradas");
+	        
+	        //limpiar lalista
+	        lista.clear();
+	        
+	        //validar si la lista es vacia
+	        
+	        if(lista.isEmpty()) {
+	        	System.out.println("la lista esta vacia");
+	        	
+	        }else {
+	        	System.out.println("esta es la lista\n"+lista);
+	        	
+	        }
+	        //realizar actividad ;Replica el ejercicio desde su creacion de un nuevco proyecto 
+	}
+}

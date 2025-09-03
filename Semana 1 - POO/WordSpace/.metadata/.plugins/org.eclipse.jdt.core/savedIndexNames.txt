@@ -1,0 +1,4 @@
+INDEX VERSION 1.131+C:\Users\Administrador\Desktop\curso\Semana 1 - POO\WordSpace\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
+2581125514.index
+2236524432.index

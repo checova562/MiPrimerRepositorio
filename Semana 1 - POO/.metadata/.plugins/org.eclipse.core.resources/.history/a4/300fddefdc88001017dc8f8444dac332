@@ -1,0 +1,5 @@
+package com.mx.Dulces;
+
+public interface IMetodos {
+
+}

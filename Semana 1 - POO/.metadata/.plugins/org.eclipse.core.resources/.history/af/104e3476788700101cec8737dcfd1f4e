@@ -1,0 +1,154 @@
+package com.mx.Perro;
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Scanner;
+
+public class Principal {
+	
+	public static void main (String[]args) {
+		
+		
+		Perro mascota1= new Perro("Sharpei", "kenji", 5, "articulaciones");
+		Perro mascota2= new Perro("koker", "chencha", 10, "no ve ");
+		Perro mascota3= new Perro("pastor aleman", "flako", 5, "cadera");
+		Perro mascota4= new Perro("boxer", "cacheton", 3, "se le cae el pelo");
+		Perro mascota5= new Perro("buldog", "pulga", 6, "se casa rapido");
+		
+		List<Perro>lista = new ArrayList<Perro>();
+		
+		lista.add(mascota1);
+		lista.add(mascota2);
+		lista.add(mascota3);
+		lista.add(mascota4);
+		lista.add(mascota5);
+		
+		System.out.println(lista);
+		
+	/*	Perro perro = null;
+		perro= lista.get(0);
+		System.out.println(perro); 
+		
+		perro = lista.get(3);
+		perro.setRasa("popi");
+		perro.setEdad(3);
+		System.out.println(perro);
+
+		lista.remove(4);
+		System.out.println("lista de perros actualizada\n"+lista);
+		
+		System.out.println("existe"+lista.size()+"perros registrados ");
+		
+		lista.clear();
+		
+		if(lista.isEmpty()) {
+			System.out.println("la lista esta vacia");
+		}else {
+			System.out.println("esta lista \n"+lista);
+		}*/
+		
+		Perro perro = null;
+		Scanner scan =null;
+		int menuPrincipal =0, menuSecundario=0, indice=0;
+		String rasa, nombre, malestar;
+		int edad;
+		
+	
+	do {
+		System.out.println("----- M E N U -----");
+		System.out.println("1.- agregar un menu registro");
+		System.out.println("2.- mostrar una lista");
+		System.out.println("3 editar");
+		System.out.println("4 buscar un ellemento en la lista ");
+		System.out.println("5 eliminar un elemento");
+		System.out.println("6 contar con todos los elementos");
+		System.out.println("7 eliminar todo de la lista ");
+		System.out.println("8 salir del menu");
+		System.out.println("*** elije una opcion deltro del menu ****");
+		scan = new Scanner(System.in);
+		menuPrincipal = scan.nextInt();
+		
+	  case 1:
+		  System.out.println("Escriva el nuebo nombre");
+		  scan = new Scanner(System.in);
+	        nombre = scan.nextLine();
+	        perso.setNombre(nombre);
+	        lista.set(indice, perso);
+	        System.out.println("Se editó correctamente");
+	        break;
+		  
+	   case 2:
+	        System.out.println("Escribe el nuevo apellido");
+	        scan = new Scanner(System.in);
+	        apellido = scan.nextLine();
+	        perso.setApellido(apellido);
+	        lista.set(indice, perso);
+	        System.out.println("Se editó correctamente");
+	        break;
+
+	    case 3:
+	        System.out.println("Escribe la nueva edad");
+	        scan = new Scanner(System.in);
+	        edad = scan.nextInt();
+	        perso.setEdad(edad);
+	        lista.set(indice, perso);
+	        System.out.println("Se editó correctamente");
+	        break;
+
+	    case 4:
+	        System.out.println("Escribe la nueva nacionalidad");
+	        scan = new Scanner(System.in);
+	        nacionalidad = scan.nextLine();
+	        perso.setNacionalidad(nacionalidad);
+	        lista.set(indice, perso);
+	        System.out.println("Se editó correctamente");
+	        break;
+
+	    case 5:
+	        System.out.println("Saliendo del menú");
+	        break;
+	    	default:
+	    		System.out.println("Opción no válida");
+	    		break;        
+		  
+	}
+ }while(menuSecundario !=5);
+ break;
+ 
+case 4:
+ System.out.println("4 buscar elementos en la lista");
+ System.out.println("cual es el indice que deseas buscar ");
+ scan = new Scanner(System.in);
+ indice = scan.nextInt();
+ perso = lista.get(indice);
+ System.out.println("elementos encontrados: \n"+ perso);
+ break;
+ 
+case 5:
+ System.out.println("5 eliminar un elemento ");
+ System.out.println("que desaeas eleiminar ");
+ scan = new Scanner(System.in);
+ indice = scan.nextInt();
+ lista.remove(indice);
+ System.out.println("el elemiento eliminado \nLista actualizada \n"+lista);
+ break;
+ 
+case 6:
+ System.out.println("6 contando los elemetos de la lista");
+ System.out.println("existen " + lista.size() + "personas registradas");
+ break;
+ 
+case 7:
+ System.out.println("saliendo del menu vuelve pronto");
+ break;
+ default:
+	 System.out.println("opcion invalida");
+	 break;
+ 
+}
+}while(menuPrinsipal !=8);
+		}
+
+	}
+}
+

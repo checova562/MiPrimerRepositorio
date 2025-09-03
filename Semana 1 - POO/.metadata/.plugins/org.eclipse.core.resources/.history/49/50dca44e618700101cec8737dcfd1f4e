@@ -1,0 +1,12 @@
+package com.mx.Perro;
+
+public class Principal {
+	
+	public static void main (String[]args) {
+		
+		
+		Perro mascota1= new Perro("Sharpei", "kenji", 5, "articulaciones");
+		
+	}
+
+}
