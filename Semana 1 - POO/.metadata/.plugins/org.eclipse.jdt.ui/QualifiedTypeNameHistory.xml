@@ -27,4 +27,17 @@
     <fullyQualifiedTypeName name="com.mx.Implementacion.ImplementacionAudifono"/>
     <fullyQualifiedTypeName name="com.mx.Entidad.Audifonos"/>
     <fullyQualifiedTypeName name="java.lang.Object"/>
+    <fullyQualifiedTypeName name="java.lang.StrictMath"/>
+    <fullyQualifiedTypeName name="com.mx.Herencia.Padre"/>
+    <fullyQualifiedTypeName name="com.mx.Herencia.Hijo"/>
+    <fullyQualifiedTypeName name="com.mx.HerenciaPractica.Perro"/>
+    <fullyQualifiedTypeName name="com.mxEntidades.Profecionista"/>
+    <fullyQualifiedTypeName name="com.mxEntidades.Medico"/>
+    <fullyQualifiedTypeName name="com.mxEntidades.Abogado"/>
+    <fullyQualifiedTypeName name="Principal.Mascotas"/>
+    <fullyQualifiedTypeName name="Principal.Perro"/>
+    <fullyQualifiedTypeName name="Principal.Gatos"/>
+    <fullyQualifiedTypeName name="com.mx.entidades.Pelicula"/>
+    <fullyQualifiedTypeName name="com.mx.entidades.Documental"/>
+    <fullyQualifiedTypeName name="com.mx.Principal.Disponible"/>
 </qualifiedTypeNameHistroy>
